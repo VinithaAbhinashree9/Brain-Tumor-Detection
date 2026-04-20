@@ -1,6 +1,3 @@
-Here’s your content rewritten in a **clean, human, project-report style** 👇
-
----
 
 #  Brain Tumor Detection using Deep Learning (MobileNetV2)
 
